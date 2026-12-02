@@ -7,9 +7,9 @@ This week's homework will give you more practice refactoring code to take advant
 
 ## Files in this Directory
 
-
-- `poisson_solver.py`: the main numerical code. This file builds the problem, assembles the matrix, solves it, and returns the result.
-- `poisson_demo.py`: a small script that runs the solver and visualizes the results.
+- `poisson_solver.py`: the main numerical code for the NumPy practice. This file builds the problem, assembles the matrix, solves it, and returns the result.
+- `poisson_demo.py`: a small script that runs the Poisson solver and visualizes the results.
+- `pandas_apply_example.py`: small script for the Pandas practice.
 
 Please put your answers to the assignment below in `answers.md`. Be sure to commit and push all changes to the files in this directory.
 
